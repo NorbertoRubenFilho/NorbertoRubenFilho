@@ -2,11 +2,11 @@
 
 ###
 
-<p align="left">Meu nome é Norberto, estudo programação e busco estágio na área de TI.</p>
+<p align="left">Meu nome é Norberto, estudo programação e busco uma entrada na área de TI.</p>
 
 ###
 
-<h2 align="left">Tenho 20 anos e curso ciência da computação.</h2>
+<h2 align="left">Tenho 22 anos e sou Graduado em Ciência da computação .</h2>
 
 ###
 
