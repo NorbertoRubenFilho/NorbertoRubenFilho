@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Meu nome é Norberto, estudo programação e busco uma entrada na área de TI.</p>
+<p align="left">Meu nome é Norberto, estudo programação e busco uma oportunidade de entrada na área de TI.</p>
 
 ###
 
